@@ -1,0 +1,37 @@
+/* Café Carino — design tokens
+   Palette: eucalypt green · oat cream · brick-red (the van) · honey gold
+   Type: Playfair Display (display) + Work Sans (UI/body) */
+:root{
+  /* greens */
+  --eucalypt:#34493B;
+  --eucalypt-deep:#243228;
+  --eucalypt-soft:#4A6151;
+
+  /* creams */
+  --oat:#F3EBDA;
+  --oat-2:#EBE0CB;
+  --oat-3:#E2D4B9;
+
+  /* the van red + gold */
+  --brick:#BC3B2E;
+  --brick-deep:#9C2C21;
+  --honey:#C9963A;
+  --honey-soft:#E3C079;
+
+  /* ink */
+  --ink:#22281F;
+  --ink-soft:#3A4136;
+  --muted:#6E7468;
+  --line:rgba(34,40,31,.14);
+  --line-cream:rgba(243,235,218,.18);
+
+  --paper:var(--oat);
+  --maxw:1200px;
+  --r:14px;
+  --r-lg:22px;
+  --shadow:0 18px 48px rgba(34,40,31,.16);
+  --shadow-card:0 24px 70px rgba(20,26,18,.34);
+
+  --f-display:"Playfair Display",Georgia,serif;
+  --f-body:"Work Sans",system-ui,-apple-system,sans-serif;
+}
